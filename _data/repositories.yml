@@ -2,4 +2,7 @@ github_users:
   - RoManInv
 
 github_repos:
+  - RoManInv/one-time-privilege-approval
+  - RoManInv/HomePortal
+  - LUH-DBS/BTW-RouteRecommendAnalyse
   - RoManInv/TOI-FGPT

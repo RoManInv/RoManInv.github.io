@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: Research associate at the <a href='https://www.tu.berlin/d2ip'> Data Integration and Data Preparation (D2IP) group, TU Berlin</a>. dakai.men@tu-berlin.de.
+subtitle: Research associate at the <a href='https://www.tu.berlin/d2ip'> Data Integration and Data Preparation (D2IP) group, TU Berlin</a>.
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Dakai Men</p></br>
-    <p>dakai.men@tu-berlin.de</p>
+    <p>steven.dakai.men@gmail.com</p>
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
